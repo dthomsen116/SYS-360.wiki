@@ -1,1 +1,17 @@
-sys-360
+Welcome to the SYS-360 wiki!
+
+# Directory
+| Date | Assignment |  Tech Journal
+| ------------- | ------------- | ------------- |
+| 1/17 | **Lab 1‐1** | [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-1%E2%80%901:-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course) |
+| 1/22 | **Lab 1‐2** | [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-1%E2%80%902-AWS-Learner%E2%80%90Lab-Set%E2%80%90Up) |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
+| / | **** |  [TJ]() |
