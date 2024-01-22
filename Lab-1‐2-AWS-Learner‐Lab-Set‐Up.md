@@ -19,12 +19,9 @@ Set up the Learner-Lab
 
 1. Create a key pair
 
-> - Navigate to console
-> - Click AWS details and download the .PEM for SSH, .PPK for Putty
-
-**OR**
-
 > - EC2 -> Key Pairs -> Create Key pair
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/35affd63-2e05-4bdd-b472-dbb72f65a7eb)
 
 2. Create a security group
 
@@ -36,7 +33,7 @@ Set up the Learner-Lab
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
-
+N/A
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
