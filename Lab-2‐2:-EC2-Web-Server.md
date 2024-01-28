@@ -41,6 +41,9 @@ In this lab, you will launch an instance in AWS, set it up as a web server, conf
 
 5. Terminate Instance
 
+> ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/d5a0085e-ea2c-4bdc-ba04-869b2d160ea2)
+
+
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
