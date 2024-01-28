@@ -33,7 +33,7 @@ Learn how to launch and manage instances
 
 
 ## Troubles Encountered
-**List out any issues that were encountered while working on the assignment. **
+**List out any issues that were encountered while working on the assignment.**
 
 The Security Group was configured with an alternate IP address causing multiple SSH issues. Changing the security group settings to my current workstation IP worked. 
 
