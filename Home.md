@@ -7,7 +7,7 @@ Welcome to the SYS-360 wiki!
 | 1/22 | **Lab 1‐2** | [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-1%E2%80%902-AWS-Learner%E2%80%90Lab-Set%E2%80%90Up) |
 | 1/28 | **Lab 2‐1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%901:-Getting-Started-with-Amazon-EC2) |
 | 1/28 | **Lab 2-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%902:-EC2-Web-Server) |
-| / | **Lab X-X** |  [TJ]() |
+| 1/29 | **Lab 2-3** |  [TJ]() |
 | / | **Lab X-X** |  [TJ]() |
 | / | **Lab X-X** |  [TJ]() |
 | / | **Lab X-X** |  [TJ]() |
