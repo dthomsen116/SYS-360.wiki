@@ -8,7 +8,8 @@ Welcome to the SYS-360 wiki!
 | 1/28 | **Lab 2‐1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%901:-Getting-Started-with-Amazon-EC2) |
 | 1/28 | **Lab 2-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%902:-EC2-Web-Server) |
 | 1/29 | **Lab 2-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%903:-IAM-Console) |
-| 2/2 | **Lab 3-1** |  [TJ]() |
+| 2/2 | **Lab 3-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%901-%E2%80%90-AWS-with-CLI) |
+| 2/2 | **Lab 3-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%902-AWS-EC2-with-CLI-%E2%80%90-Lab-2) |
 | / | **Lab X-X** |  [TJ]() |
 | / | **Lab X-X** |  [TJ]() |
 | / | **Lab X-X** |  [TJ]() |
