@@ -14,6 +14,8 @@
 ## Steps from the process
 **Walkthrough the process of the lab**
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/03034035-e728-42e9-aac7-947d1214e59f)
+
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
