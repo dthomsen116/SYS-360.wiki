@@ -10,10 +10,10 @@ Welcome to the SYS-360 wiki!
 | 1/29 | **Lab 2-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%903:-IAM-Console) |
 | 2/2 | **Lab 3-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%901-%E2%80%90-AWS-with-CLI) |
 | 2/2 | **Lab 3-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%902-AWS-EC2-with-CLI-%E2%80%90-Lab-2) |
-| 2/13 | **Lab 4-1** |  [TJ]() |
-| 2/13 | **Lab 4-2** |  [TJ]() |
-| 2/13 | **Lab 4-3** |  [TJ]() |
-| 2/14 | **Ass. 5-1** |  [TJ]() |
+| 2/13 | **Lab 4-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%901:-S3-Server%E2%80%90side-Encryption-%E2%80%90-Server-Provided-Keys) |
+| 2/13 | **Lab 4-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%902:-S3-SSE-%E2%80%90-Client-Provided-Keys) |
+| 2/13 | **Lab 4-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%903-Working-with-EBS) |
+| 2/14 | **Ass. 5-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Assignment-5%E2%80%901-Protecting-Data-in-Your-Application) |
 | 2/14 | **Lab 5-1** |  [TJ]() |
 | 2/14 | **Lab 5-2** |  [TJ]() |
 | 2/14 | **Lab 5-3** |  [TJ]() |
