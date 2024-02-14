@@ -10,10 +10,15 @@ Welcome to the SYS-360 wiki!
 | 1/29 | **Lab 2-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%903:-IAM-Console) |
 | 2/2 | **Lab 3-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%901-%E2%80%90-AWS-with-CLI) |
 | 2/2 | **Lab 3-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%902-AWS-EC2-with-CLI-%E2%80%90-Lab-2) |
-| / | **Lab 4-1** |  [TJ]() |
-| / | **Lab X-X** |  [TJ]() |
-| / | **Lab X-X** |  [TJ]() |
-| / | **Lab X-X** |  [TJ]() |
-| / | **Lab X-X** |  [TJ]() |
-| / | **Lab X-X** |  [TJ]() |
+| 2/13 | **Lab 4-1** |  [TJ]() |
+| 2/13 | **Lab 4-2** |  [TJ]() |
+| 2/13 | **Lab 4-3** |  [TJ]() |
+| 2/14 | **Ass. 5-1** |  [TJ]() |
+| 2/14 | **Lab 5-1** |  [TJ]() |
+| 2/14 | **Lab 5-2** |  [TJ]() |
+| 2/14 | **Lab 5-3** |  [TJ]() |
+| 2/ | **Lab X-X** |  [TJ]() |
+| 2/ | **Lab X-X** |  [TJ]() |
+| 2/ | **Lab X-X** |  [TJ]() |
+
 
