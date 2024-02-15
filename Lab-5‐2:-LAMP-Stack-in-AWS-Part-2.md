@@ -99,6 +99,7 @@ Ensure successful login with the root user name and the MySQL root password.
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
+Changed password in the gui to use Random-gen as it is a public facing interface
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
