@@ -16,7 +16,7 @@ Welcome to the SYS-360 wiki!
 | 2/14 | **Ass. 5-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Assignment-5%E2%80%901-Protecting-Data-in-Your-Application) |
 | 2/14 | **Lab 5-1** |  [TJ]() |
 | 2/14 | **Lab 5-2** |  [TJ]() |
-| 2/14 | **Lab 5-3** |  [TJ]() |
+| 2/14 | **Lab 5-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%903:-Setting-up-WordPress-on-LAMP) |
 | 2/ | **Lab X-X** |  [TJ]() |
 | 2/ | **Lab X-X** |  [TJ]() |
 | 2/ | **Lab X-X** |  [TJ]() |
