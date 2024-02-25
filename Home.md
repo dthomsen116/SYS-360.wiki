@@ -1,5 +1,6 @@
-
 <div align="center">
+
+# Welcome to the SYS‐360 wiki!
 
 # Directory
 | Date | Assignment | Tech Journal |
