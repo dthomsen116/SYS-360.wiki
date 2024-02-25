@@ -1,24 +1,26 @@
 Welcome to the SYS-360 wiki!
 
+<div align="center">
+
 # Directory
-| Date | Assignment |  Tech Journal
+| Date | Assignment | Tech Journal |
 | ------------- | ------------- | ------------- |
-| 1/17 | **Lab 1‐1** | [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-1%E2%80%901:-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course) |
-| 1/22 | **Lab 1‐2** | [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-1%E2%80%902-AWS-Learner%E2%80%90Lab-Set%E2%80%90Up) |
-| 1/28 | **Lab 2‐1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%901:-Getting-Started-with-Amazon-EC2) |
-| 1/28 | **Lab 2-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%902:-EC2-Web-Server) |
-| 1/29 | **Lab 2-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%903:-IAM-Console) |
-| 2/2 | **Lab 3-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%901-%E2%80%90-AWS-with-CLI) |
-| 2/2 | **Lab 3-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%902-AWS-EC2-with-CLI-%E2%80%90-Lab-2) |
-| 2/13 | **Lab 4-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%901:-S3-Server%E2%80%90side-Encryption-%E2%80%90-Server-Provided-Keys) |
-| 2/13 | **Lab 4-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%902:-S3-SSE-%E2%80%90-Client-Provided-Keys) |
-| 2/13 | **Lab 4-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%903-Working-with-EBS) |
-| 2/14 | **Ass. 5-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Assignment-5%E2%80%901-Protecting-Data-in-Your-Application) |
-| 2/14 | **Lab 5-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%901:-LAMP-Stack-in-AWS-%E2%80%90-Part-1) |
-| 2/14 | **Lab 5-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%902:-LAMP-Stack-in-AWS-Part-2) |
-| 2/14 | **Lab 5-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%903:-Setting-up-WordPress-on-LAMP) |
-| 2/25 | **Ass. 6-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Assignment-6%E2%80%901:-AWS-Cloud-Foundations-Module-8) |
-| 2/25 | **Lab 6-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%901:-Build-a-Database-Server) |
-| 2/25 | **Lab 6-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%902:-Getting-Started-with-DynamoDB) |
+| 1/17 | **Lab 1‐1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-1%E2%80%901:-Accessing-the-AWS-Sandbox-in-Cloud-Foundations-Course) |
+| 1/22 | **Lab 1‐2** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-1%E2%80%902-AWS-Learner%E2%80%90Lab-Set%E2%80%90Up) |
+| 1/28 | **Lab 2‐1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%901:-Getting-Started-with-Amazon-EC2) |
+| 1/28 | **Lab 2-2** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%902:-EC2-Web-Server) |
+| 1/29 | **Lab 2-3** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-2%E2%80%903:-IAM-Console) |
+| 2/2 | **Lab 3-1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%901-%E2%80%90-AWS-with-CLI) |
+| 2/2 | **Lab 3-2** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-3%E2%80%902-AWS-EC2-with-CLI-%E2%80%90-Lab-2) |
+| 2/13 | **Lab 4-1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%901:-S3-Server%E2%80%90side-Encryption-%E2%80%90-Server-Provided-Keys) |
+| 2/13 | **Lab 4-2** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%902:-S3-SSE-%E2%80%90-Client-Provided-Keys) |
+| 2/13 | **Lab 4-3** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-4%E2%80%903-Working-with-EBS) |
+| 2/14 | **Ass. 5-1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-5%E2%80%901-Protecting-Data-in-Your-Application) |
+| 2/14 | **Lab 5-1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%901:-LAMP-Stack-in-AWS-%E2%80%90-Part-1) |
+| 2/14 | **Lab 5-2** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%902:-LAMP-Stack-in-AWS-Part-2) |
+| 2/14 | **Lab 5-3** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%903:-Setting-up-WordPress-on-LAMP) |
+| 2/25 | **Ass. 6-1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-6%E2%80%901:-AWS-Cloud-Foundations-Module-8) |
+| 2/25 | **Lab 6-1** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%901:-Build-a-Database-Server) |
+| 2/25 | **Lab 6-2** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%902:-Getting-Started-with-DynamoDB) |
 
-
+</div>
