@@ -17,8 +17,8 @@ Welcome to the SYS-360 wiki!
 | 2/14 | **Lab 5-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%901:-LAMP-Stack-in-AWS-%E2%80%90-Part-1) |
 | 2/14 | **Lab 5-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%902:-LAMP-Stack-in-AWS-Part-2) |
 | 2/14 | **Lab 5-3** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-5%E2%80%903:-Setting-up-WordPress-on-LAMP) |
-| 2/ | **Lab X-X** |  [TJ]() |
-| 2/ | **Lab X-X** |  [TJ]() |
-| 2/ | **Lab X-X** |  [TJ]() |
+| 2/25 | **Ass. 6-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Assignment-6%E2%80%901:-AWS-Cloud-Foundations-Module-8) |
+| 2/25 | **Lab 6-1** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%901:-Build-a-Database-Server) |
+| 2/25 | **Lab 6-2** |  [TJ](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%902:-Getting-Started-with-DynamoDB) |
 
 
