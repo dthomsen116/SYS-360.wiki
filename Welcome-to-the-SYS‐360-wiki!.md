@@ -1,4 +1,3 @@
-Welcome to the SYS-360 wiki!
 
 <div align="center">
 
