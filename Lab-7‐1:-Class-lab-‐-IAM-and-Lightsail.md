@@ -70,16 +70,6 @@ Demonstrate accessibility by adding a post to your WordPress site.
 ![14](https://github.com/dthomsen116/SYS-360/assets/71229951/45ff2223-7952-4729-8d46-5bd8647b129f)
 
 
-
-## Submission:
-Include a screenshot of the running Lightsail WordPress instance and the custom post. Mention team member names. Limit one submission per team.
-
-## Step 6: Clean up
-a. On the Instances tab, choose the ellipsis (⋮) icon next to the WordPress instance.
-b. Choose Delete, then confirm with Yes.
-
-
-
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
