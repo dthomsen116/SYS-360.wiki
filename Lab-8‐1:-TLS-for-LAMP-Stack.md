@@ -68,11 +68,18 @@ The automated aspects of certificate management are carried out by a software ag
 
 - Make a new SSL Conf
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/59f8cfc7-4491-4dcb-8bdd-7352f903ed86)
+
+
 ```bash
-[ec2-user ~]$ 
-[ec2-user ~]$ 
-[ec2-user ~]$ 
+comment out #SSLCipherSuite HIGH:MEDIUM:!aNULL:!MD5
+[ec2-user ~]$ yum list installed | grep httpd 
+[ec2-user ~]$ yum list installed | grep openssl
 ```
+
+- Test again
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/cdca4fc2-9839-4572-8868-f292c415dbeb)
 
 
 ## Additional Notes
