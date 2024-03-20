@@ -1,5 +1,9 @@
 # Thomsen Tech Journal
 
+# Worked with:
+  - [Abijah B.](https://github.com/T20A026)
+  - [Alex B.](https://github.com/alexander4333)
+
 # Table of Contents
 
 1. [Stated Goal of the Assignment](#stated-goal-of-the-assignment)
