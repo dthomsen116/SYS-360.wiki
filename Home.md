@@ -23,6 +23,8 @@
 | 2/25 | **Lab 6-2: Getting Started with DynamoDB** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%902:-Getting-Started-with-DynamoDB) |
 | 2/25 | **Lab 7-1: IAM and Lightsail** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-7%E2%80%901:-Class-lab-%E2%80%90-IAM-and-Lightsail) |
 | 2/25 | **Ass. 7-1: Elastic Beanstalk** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity) |
-| 2/25 | **Lab 8-1: TLS for LAMP Stack** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-8%E2%80%901:-TLS-for-LAMP-Stack) |
-| 2/25 | **Lab 8-2: Let's Encrypt for TLS** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS) 
+| 3/19 | **Lab 8-1: TLS for LAMP Stack** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-8%E2%80%901:-TLS-for-LAMP-Stack) |
+| 3/19 | **Lab 8-2: Let's Encrypt for TLS** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS) 
+|3/20|**Lab 9-1 Monitoring Instances with Amazon Coudwatch**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-9%E2%80%901-Monitoring-Instances-with-Amazon-Cloudwatch)|
+|3/20|**Lab 9-2 CloudWatch Agent on Windows Instance**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-9%E2%80%902-CloudWatch-Agent-on-Windows)|
 </div>
