@@ -23,5 +23,9 @@
 | 2/25 | **Lab 6-2: Getting Started with DynamoDB** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-6%E2%80%902:-Getting-Started-with-DynamoDB) |
 | 2/25 | **Lab 7-1: IAM and Lightsail** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-7%E2%80%901:-Class-lab-%E2%80%90-IAM-and-Lightsail) |
 | 2/25 | **Ass. 7-1: Elastic Beanstalk** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity) |
+| 2/25 | **Ass. 7-1: Elastic Beanstalk** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity) |
+| 2/25 | **Ass. 7-1: Elastic Beanstalk** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity) |
+| 2/25 | **Ass. 7-1: Elastic Beanstalk** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity) |
+| 2/25 | **Ass. 7-1: Elastic Beanstalk** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-7%E2%80%901-Elastic-Beanstalk-Activity) |
 
 </div>
