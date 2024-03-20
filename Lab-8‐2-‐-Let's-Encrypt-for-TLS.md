@@ -31,11 +31,15 @@ The automated aspects of certificate management are carried out by a software ag
 ### Step 2 - Use Certbot to acquire a certificate for your server
 
 ```bash
-[ec2-user ~]$ 
-[ec2-user ~]$ 
-[ec2-user ~]$ 
-sudo wget -r --no-parent -A 'epel-release-*.rpm' https://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/
+[ec2-user ~]$ cd /home/ec2-user
+[ec2-user ~]$ sudo wget -r --no-parent -A 'epel-release-*.rpm' https://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/
+[ec2-user ~]$ sudo yum-config-manager --enable epel*
+[ec2-user ~]$ sudo yum install -y certbot python2-certbot-apache
 ```
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/5041287f-7112-466c-85ef-c33d98a9edbe)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/6c22a28f-4552-4a88-ae4c-afdb78367e95)
 
 
 
