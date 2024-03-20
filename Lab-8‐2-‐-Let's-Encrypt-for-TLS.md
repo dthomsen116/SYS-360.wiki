@@ -11,8 +11,34 @@
 ## Stated Goal of the Assignment
 **What is the goal of the assignment?**
 
+In this lab, you will update your LAMP Server so that it is using a certificate issued by a Certificate Authority (Let's Encrypt) instead of one that is self-signed.
+
+The "Let's Encrypt" Certificate Authority is the centerpiece of an effort by the Electronic Frontier Foundation (EFF) to encrypt the entire internet. In line with that goal, Let's Encrypt host certificates are designed to be created, validated, installed, and maintained with minimal human intervention.
+
+The automated aspects of certificate management are carried out by a software agent running on your web server. After you install and configure the agent (aka Certbot), it communicates securely with Let's Encrypt and performs administrative tasks on Apache and the key management system.
+
 ## Steps from the process
 **Walkthrough the process of the lab**
+
+### Step 1 - Acquire a Sub-Domain to use for your server  (using DuckDNS)
+
+- Acquire DuckDNS domain
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/a7fed98c-4310-44e9-b085-fd0a6a29db10)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/24c0cdd3-d934-48fc-b0bd-54c52cffa38f)
+
+### Step 2 - Use Certbot to acquire a certificate for your server
+
+```bash
+[ec2-user ~]$ 
+[ec2-user ~]$ 
+[ec2-user ~]$ 
+sudo wget -r --no-parent -A 'epel-release-*.rpm' https://dl.fedoraproject.org/pub/epel/7/x86_64/Packages/e/
+```
+
+
+
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
