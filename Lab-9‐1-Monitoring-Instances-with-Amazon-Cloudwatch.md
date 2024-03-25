@@ -11,6 +11,13 @@
 ## Stated Goal of the Assignment
 **What is the goal of the assignment?**
 
+You can monitor your instances using Amazon CloudWatch, which collects and processes raw data from Amazon EC2 into readable, near real-time metrics. These statistics are recorded for a period of 15 months, so that you can access historical information and gain a better perspective on how your web application or service is performing.
+
+
+## Steps from the process
+**Walkthrough the process of the lab**
+
+
 ### Task 1: Enable Detailed Monitoring
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/d291be00-407a-4ff0-8385-5e215b2df16b)
@@ -43,8 +50,6 @@
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/5f0cbda6-ec19-4f63-8b25-0804bfef0045)
 
 
-## Steps from the process
-**Walkthrough the process of the lab**
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
