@@ -27,4 +27,6 @@
 | 3/19 | **Lab 8-2: Let's Encrypt for TLS** | [Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-8%E2%80%902-%E2%80%90-Let's-Encrypt-for-TLS) 
 |3/20|**Lab 9-1 Monitoring Instances with Amazon Coudwatch**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-9%E2%80%901-Monitoring-Instances-with-Amazon-Cloudwatch)|
 |3/20|**Lab 9-2 CloudWatch Agent on Windows Instance**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-9%E2%80%902-CloudWatch-Agent-on-Windows)|
+|4/2|**Lab 10-1 AWS Virtual Private Cloud**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-10%E2%80%901-AWS-Virtual-Private-Cloud)|
+|4/2|**Lab 10-2 VPC From Scratch**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-10%E2%80%902-VPC-From-Scratch)|
 </div>
