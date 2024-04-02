@@ -29,4 +29,5 @@
 |3/20|**Lab 9-2 CloudWatch Agent on Windows Instance**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-9%E2%80%902-CloudWatch-Agent-on-Windows)|
 |4/2|**Lab 10-1 AWS Virtual Private Cloud**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-10%E2%80%901-AWS-Virtual-Private-Cloud)|
 |4/2|**Lab 10-2 VPC From Scratch**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-10%E2%80%902-VPC-From-Scratch)|
+|4/2|**Ass. 10-2 Cloudbreed Vulnerability **|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-10%E2%80%901-%E2%80%90-Cloudbleed-Vulnerability)|
 </div>
