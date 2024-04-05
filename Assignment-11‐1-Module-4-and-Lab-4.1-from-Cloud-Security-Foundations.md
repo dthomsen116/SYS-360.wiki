@@ -11,8 +11,14 @@
 ## Stated Goal of the Assignment
 **What is the goal of the assignment?**
 
+For this Assignment, complete Module 4 "Securing your Infrastructure" from the AWS  Cloud Security Foundations course 
+
 ## Steps from the process
 **Walkthrough the process of the lab**
+
+### Task 1: Analyzing the VPC and private subnet resource settings
+
+
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
