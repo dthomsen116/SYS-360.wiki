@@ -16,8 +16,17 @@ For this Assignment, complete Module 4 "Securing your Infrastructure" from the A
 ## Steps from the process
 **Walkthrough the process of the lab**
 
-### Task 1: Analyzing the VPC and private subnet resource settings
+- Set up AWS NAT
 
+- Go to VPC - Create NAT
+
+- Allow private to connect to pub subnet
+
+-Check
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/b16f0144-5453-4fdb-bb02-89f1213381e4)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/a3b13462-6285-434a-b813-4f255696eca2)
 
 
 ## Additional Notes
