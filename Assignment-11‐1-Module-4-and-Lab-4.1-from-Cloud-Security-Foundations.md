@@ -26,6 +26,8 @@ For this Assignment, complete Module 4 "Securing your Infrastructure" from the A
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/b16f0144-5453-4fdb-bb02-89f1213381e4)
 
+(Sorry for the ugly terminal I was having issues with the terminal I have set up so I had to use a backup app.)
+
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/a3b13462-6285-434a-b813-4f255696eca2)
 
 
