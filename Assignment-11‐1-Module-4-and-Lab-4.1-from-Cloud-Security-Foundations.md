@@ -22,7 +22,7 @@ For this Assignment, complete Module 4 "Securing your Infrastructure" from the A
 
 - Allow private to connect to pub subnet
 
--Check
+- Check
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/b16f0144-5453-4fdb-bb02-89f1213381e4)
 
