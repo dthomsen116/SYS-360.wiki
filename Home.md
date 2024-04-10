@@ -33,5 +33,7 @@
 |4/2|**Ass. 11-1 Module 4 and Lab 4.1 from Cloud Security Foundations**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Assignment-11%E2%80%901-Module-4-and-Lab-4.1-from-Cloud-Security-Foundations)|
 |4/2|**Lab 11-1 NAT Gateways Instance**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-11%E2%80%901-NAT-Gateways-Instance)|
 |4/2|**Lab 11-2 AWS VPC NACLs**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-11%E2%80%902-AWS-VPC-NACLs)|
+|4/10|**Lab 12-1 CloudTrail**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-12%E2%80%901-CloudTrail)|
+|4/10|**Lab 12-2 CloudTrail, SNS, CloudWatch, EventBuilder and Athena**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-12%E2%80%902-CloudTrail,-SNS,-CloudWatch,-EventBuilder-and-Athena)|
 
 </div>
