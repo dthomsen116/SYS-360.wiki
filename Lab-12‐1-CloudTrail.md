@@ -38,11 +38,17 @@ Using a full AWS account (not AWS Educate/Vocareum) - complete the lab with the 
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/def01f8d-0771-4385-9ef5-9e0383de1582)
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/c3bbf0a8-8a22-4a0c-8804-68a9cf09c942)
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/873b3dc7-031f-494b-bdbc-1e8d0275e48b)
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/6138eeb0-1930-4fd2-ab1a-0fbf79f74c58)
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/28a01270-e78c-4d4a-bbe7-2fc329fcc920)
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/38515344-eb72-4e0d-8078-16504a90c0bc)
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/dca7c63f-77f5-4cd4-9045-116d69c1cb57)
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
