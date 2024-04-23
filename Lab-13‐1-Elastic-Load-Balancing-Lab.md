@@ -91,6 +91,9 @@ You created an Auto Scaling group with a minimum of two instances and a maximum 
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/58aa1d37-55c2-4001-bd51-5df484fcb518)
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/21a36351-9811-449a-a603-bb8714579e8f)
+
+
 ### Task 6: Terminate Web Server 1
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/5eba15ed-6d1d-4495-891c-708552579b29)
