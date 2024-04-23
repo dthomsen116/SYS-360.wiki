@@ -36,6 +36,6 @@
 |4/10|**Lab 12-1 CloudTrail**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-12%E2%80%901-CloudTrail)|
 |4/10|**Lab 12-2 CloudTrail, SNS, CloudWatch, EventBuilder and Athena**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-12%E2%80%902-CloudTrail,-SNS,-CloudWatch,-EventBuilder-and-Athena)|
 ||**Lab 13-1 Elastic Load Balancing Lab**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-13%E2%80%901-Elastic-Load-Balancing-Lab)|
-||**Lab 13-2 Auto_Scaling and Load Balancer Lab**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-13%E2%80%901-Elastic-Load-Balancing-Lab)|
+||**Lab 13-2 Auto_Scaling and Load Balancer Lab**|[Tech Journal](https://github.com/dthomsen116/SYS-360/wiki/Lab-13%E2%80%902-Auto_Scaling-and-Load-Balancer-Lab)|
 
 </div>
