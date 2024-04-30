@@ -24,16 +24,53 @@ Objectives: Build a LAMP Stack in which the Database (MySQL) is on a separate se
 
 ### Step Two: Start from scratch?
 
-Error in resetting Lab Environment. Stuck in reset for almost an hour.
+Reset took 3 hours...
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/d8253d20-98eb-4574-aed6-d3039834e691)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/747b5554-0935-403c-8359-f4d7cc57dcab)
 
 
 ### Step Three: Configure Networking (VPC, Elastic IPs, Gateway, Routing)
 
+VPC - 10.10.0.0/16 - Dave-Final-VPC
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/2bfac1e4-6a93-476d-8509-d57fc8986938)
+
+Public Subnet - 10.10.10.0/24 - Dave-Public-Subnet
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/493bd77f-5a3f-466e-a1f2-0660891aa053)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/b5aa7b06-d5b4-4889-bfab-ea54d54f57f8)
+
+Internet Gateway
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/b78d3792-9aed-4a26-bdf0-88d3ee53fbfd)
+
+Attatch IGW to VPC
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/de6a16b9-254e-4f8d-8732-c074a57098f2)
+
+Create Elastic IP
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/f6b3d04d-0055-410d-ae74-fce65c351be5)
+
+Create Public and Private Route Tables
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/08838f26-8e2e-48eb-adcc-0f2b1832ec43)
+
+Attatch The Public and Private Subnets
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/7be6bfcd-7ced-434c-8bd8-351409627ee1)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/db9467d2-7ba8-462e-9a31-cb251f9dba37)
+
+Allow Internet to Public
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/e7519f15-5a69-4a8c-a783-843ab9500c81)
 
 ### Step Four: Create Instances
+
 
 
 
