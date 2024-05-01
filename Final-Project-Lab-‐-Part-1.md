@@ -166,6 +166,23 @@ Start the MySQL service and it will actually connect
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
 
+Web Server (pub subnet) - successful netcat to Database Server on tcp/3306
+
+Jump Box (pub subnet) - Unsuccessful netcat to Database server on tcp/3306
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/0be55e9b-0656-4ac7-8e3a-2e8d2bb908d0)
+
+
+Jump box to database server - successful ssh
+
+Web server to Database server - unsuccessful ssh
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/a21aa30d-88f5-4006-a6dd-ff0c50a8bee4)
+
+
+(screenshots of security groups and or NACLs should show that the rules are correct)
+
+Taken during creation above
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
