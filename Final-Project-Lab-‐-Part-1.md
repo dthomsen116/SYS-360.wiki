@@ -69,21 +69,90 @@ Allow Internet to Public
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/e7519f15-5a69-4a8c-a783-843ab9500c81)
 
+Create Keypair
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/1f35e373-8d33-43cc-9f7e-1f09d38179b8)
+
+Create Security Group (Name was changed to Dave-Pub-SG)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/35d57982-14bd-4ed2-9c88-ec8345113e22)
+
+
+
 ### Step Four: Create Instances
 
+Web Instance - Ubuntu - Using above Key, SG, VPC, Subnet
 
+Connection ✅ 
+IP -- 10.10.10.25 ✅ 
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/f2132fff-7440-4729-a24e-4d355cfdf470)
+
+
+Jumpbox Instance - Ubuntu - Using Dave-Key, Pub-SG, Final-VPC, Pub-Subnet
+
+Connection ✅ 
+
+IP -- 10.10.10.30 ✅ 
+
+Move Keys ✅ 
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/c8454067-7cbb-4384-9b8e-9f3a0e725bb6)
+
+
+
+MYSQL Instance - Ubuntu - Using Dave-Key, Priv-SG, Final-VPC, Priv-Subnet - SSHed in via Jumpbox
+
+Connection ✅ 
+
+IP -- 10.10.15.60 ✅ 
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/4c6fa3d3-e322-4ab1-a0c0-9d5c6b889530)
 
 
 ### Step Five: Configure security groups
 
+Public:
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/c5bc1b9e-86f3-4a7b-a0ef-8b310955873c)
+
+Private:
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/91ae65d2-68a6-4ba1-a1f8-1cbf848af869)
 
 
 ### Step Six: NOTE: Also add a NAT-Gateway Instance in your Public Subnet
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/4246a9fd-a347-4c89-9223-e80e360f0ad6)
+
+Edit Priv Route Table
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/d4c52e28-a9c9-47ba-ac08-577f6516defa)
+
+Elastic IP Set for Jump Box and Web
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/bd4507b2-f997-4f22-af5b-42f41453750c)
 
 
 ### Step Seven:  Configure EC2-Web and EC2-MySQL as a LAMP Stack (can find lots of simple config guides online)
 
+Updates
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/af064ed6-1f44-42dd-a6b2-7a56d0cdbbc7)
+
+Install MySQL
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/759f5d2c-b6db-467f-aa07-f2cccce25cfb)
+
+Set Up for Wordpress (password censored)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/c1043417-b549-4caf-b735-410f0d5548aa)
+
+Install WordPress on Web and edit the Conf file:
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/264775ff-33dd-4a7c-8c1f-7d03d2c16827)
+
+Open it and Check if it works
 
 
 ## Additional Notes
