@@ -154,6 +154,14 @@ Install WordPress on Web and edit the Conf file:
 
 Open it and Check if it works
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/4c08a827-e177-4e62-9542-ced7f1ffda5f)
+
+Nope
+
+Start the MySQL service and it will actually connect
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/a38a426f-f00e-4522-8bf5-aca5f3616642)
+
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
