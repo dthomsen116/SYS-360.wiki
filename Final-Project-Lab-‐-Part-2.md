@@ -40,11 +40,25 @@ Create a Trail and wait for the Logs to come in.
 
 Navigate to the s3 bucket and read the files
 
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/32bd5722-cb65-4ce9-a3c4-da594355177e)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/a2595aa2-2cdb-447f-ae08-87e952844135)
+
+This is a Trail showing Bucket access from UserIdentity David_Thomsen, as well as much additional information such as date/time, event source, the name of the event, the region and source IP, and lastly, the bucket name and address. Ideally, there would be some form of parsing script for these files, but even reading the raw information, there is plenty of data to gather. 
 
 
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
+
+I was unable to find Cloudtrails for the Cloudwatch events specifically and I am unsure if it is due to a missed step or simply looking in the wrong places. I did this whole section multiple times (as seen by the bucket name) but I was not able to capture an active alarm without just navigating to Cloudwatch.
+
+I have documented these attempts below as well.
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/532a7166-f7e5-4894-8899-5604b085c7ef)
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/fcf795f0-44ed-4c34-9160-d9332774b7ea)
+
 
 
 ## Troubles Encountered
