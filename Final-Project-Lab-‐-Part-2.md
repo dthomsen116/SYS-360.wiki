@@ -28,6 +28,15 @@ Enhance monitoring, auditing, and security in your environment with CloudWatch, 
 Enable Alarm Recs:
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/46180513-0af5-4bb8-b176-7a1dde870dbc)
 
+Make CPU Utilization alarms for MySQL as well as WEB to ensure CPU usage is under 50%
+
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/678b8403-d260-48df-b2df-707e9a5a3926)
+
+
+
+
+
+
 Create and trigger some rules:
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/40caedf6-eb57-49d2-8fe6-42bb7dfb434b)
