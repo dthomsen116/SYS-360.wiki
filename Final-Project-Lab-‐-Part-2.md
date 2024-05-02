@@ -32,14 +32,7 @@ Make CPU Utilization alarms for MySQL as well as WEB to ensure CPU usage is unde
 
 ![image](https://github.com/dthomsen116/SYS-360/assets/71229951/678b8403-d260-48df-b2df-707e9a5a3926)
 
-
-
-
-
-
-Create and trigger some rules:
-
-![image](https://github.com/dthomsen116/SYS-360/assets/71229951/40caedf6-eb57-49d2-8fe6-42bb7dfb434b)
+![image](https://github.com/dthomsen116/SYS-360/assets/71229951/d4d1f7a0-5bda-48f5-b490-e4a05fe9e4ac)
 
 Create a Trail and wait for the Logs to come in.
 
